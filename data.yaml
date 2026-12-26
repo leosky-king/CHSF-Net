@@ -1,0 +1,6 @@
+train: datasets/images/train
+val: null
+test: datasets/images/test
+
+names:
+  0: person
